@@ -1,0 +1,21 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sim_1/new/tb_FSM.vhd,1737544796,vhdl,,,,tb_fsm,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sim_1/new/tb_Frequency_meter.vhd,1737635156,vhdl,,,,tb_frequency_meter,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sim_1/new/tb_Generator_1Hz.vhd,1737492423,vhdl,,,,tb_generator_1hz,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sim_1/new/tb_complete_counter.vhd,1737485908,vhdl,,,,tb_complete_counter,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/AN_counter.vhd,1737546219,vhdl,,,,an_counter,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/AN_generator.vhd,1737546219,vhdl,,,,an_generator,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/BCD_decoder.vhd,1737546219,vhdl,,,,bcd_decoder,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/Complete_Counter.vhd,1737570234,vhdl,,,,complete_counter,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/Data_Controller.vhd,1737546219,vhdl,,,,data_controller,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/Display_Module.vhd,1737546219,vhdl,,,,display_module,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/Edge_Detector.vhd,1737645123,vhdl,,,,edge_detector,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/FSM.vhd,1737544195,vhdl,D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sim_1/new/tb_FSM.vhd,,,fsm,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/Frequency_meter.vhd,1737645262,vhdl,,,,frequency_meter,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/Generator_1Hz.vhd,1737645505,vhdl,D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sim_1/new/tb_Generator_1Hz.vhd,,,generator_1hz,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/Return_Counter.vhd,1737569445,vhdl,,,,return_counter,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/clk_divider.vhd,1737546219,vhdl,,,,clk_divider,,,,,,,,
+D:/Main/ESECA/S1/VHDL/PBL project/RESPALDO/project_FREQ_METER_ramirez/project_FREQ_METER_ramirez.srcs/sources_1/new/decade_counter.vhd,1737633543,vhdl,,,,decade_counter,,,,,,,,
